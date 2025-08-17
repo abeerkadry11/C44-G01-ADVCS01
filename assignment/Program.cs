@@ -96,6 +96,24 @@ namespace assignment
             //} 
             #endregion
 
+            #region Q04
+
+
+            //Console.WriteLine("Enter The Size Of The List");
+            //int.TryParse(Console.ReadLine(), out int size);
+            //FixedSizeList<int> list = new FixedSizeList<int>(size);
+
+            //list.Add(10);
+            //list.Add(50);
+            //list.Add(80);
+            //list.Add(500);
+
+            //Console.WriteLine(list[2]);
+
+            #endregion
+
+
+
         }
     }
 }
