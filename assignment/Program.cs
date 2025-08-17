@@ -22,6 +22,17 @@ namespace assignment
 
 
         }
+
+        public static List<int> GetEvenNumbers(List<int> numbers)
+        {
+            List<int> selectedlist = new List<int>();
+            foreach (var num in numbers)
+            {
+                if (num % 2 == 0)
+                    selectedlist.Add(num);
+            }
+            return selectedlist;
+        }
         static void Main(string[] args)
         {
             #region Q01
@@ -48,6 +59,41 @@ namespace assignment
             //}
             //Console.WriteLine("\n"+list.GetHashCode()); // 54267293
 
+            #endregion
+
+            #region Q03
+            //Console.WriteLine("Enter The Length Of length");
+            //int.TryParse(Console.ReadLine(), out int count);
+
+            //List<int> numbers = new List<int>();
+
+            //for (int i = 0; i < count; )
+            //{
+            //    bool IsParsed;
+            //    Console.WriteLine("enter The number");
+            //    IsParsed = int.TryParse(Console.ReadLine(), out int number);
+            //    if(IsParsed)
+            //    {
+            //        numbers.Add(number);
+            //        i++;
+            //    }else
+            //    {
+            //        i = i;
+            //    }
+
+            //}
+
+            //foreach (var item in numbers)
+            //{
+            //    Console.Write($"{item} ");
+            //}
+
+            //List<int> evens =  GetEvenNumbers(numbers);
+            //Console.WriteLine("\nEven Numbers In List");
+            //foreach (var item in evens)
+            //{
+            //    Console.Write($"{item} ");
+            //} 
             #endregion
 
         }
