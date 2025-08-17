@@ -18,7 +18,7 @@ namespace demo.CustomComparer
             // emp01 is null => -ve
             // emp02 is null => +ve
             if(emp01 is null) return -1;
-            if(emp02 is null) return -1;
+            if(emp02 is null) return +c1;
 
             // emp01.Name is Null => -ve
             // emp02.Name is Null => +ve
