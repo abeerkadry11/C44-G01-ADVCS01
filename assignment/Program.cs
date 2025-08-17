@@ -112,6 +112,15 @@ namespace assignment
 
             #endregion
 
+            #region Q05
+
+            //string msg = "abbbhhhjjjioolkkkl";
+
+            //char wanted =  GetCharacter.GetChar(msg);
+            //Console.WriteLine(wanted);
+
+            #endregion
+
 
 
         }
