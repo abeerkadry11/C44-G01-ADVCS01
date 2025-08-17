@@ -1,4 +1,5 @@
-﻿using demo.EqualityComparer;
+﻿using demo.CustomComparer;
+using demo.EqualityComparer;
 using demo.Example_01;
 using demo.Example_02;
 using System.Xml.Linq;
@@ -332,28 +333,48 @@ namespace demo
             #endregion
 
 
-            int[] numbers = { 0, 50, 3, 40, 5, 6, 7, 80 };
-            Helper<int>.BubbleSort(numbers);
+            #region Icompareable
+            //int[] numbers = { 0, 50, 3, 40, 5, 6, 7, 80 };
+            //Helper<int>.BubbleSort(numbers);
 
-            foreach (int num in numbers)
-            {
-                Console.Write(num + " "); // 0 3 5 6 7 40 50 80
-            }
+            //foreach (int num in numbers)
+            //{
+            //    Console.Write(num + " "); // 0 3 5 6 7 40 50 80
+            //}
 
-            Employee[] employees =
-            {
-                new Employee(10,"Samy",900),
-                new Employee(20,"Amr",6000),
-                new Employee(30,"Salma",200),
-            };
-            Helper<Employee>.BubbleSort(employees);
+            //Employee[] employees =
+            //{
+            //    new Employee(10,"Samy",900),
+            //    new Employee(20,"Amr",6000),
+            //    new Employee(30,"Salma",200),
+            //};
+            //Helper<Employee>.BubbleSort(employees);
 
-            foreach (var item in employees)
-            {
-                Console.WriteLine(item);
-            }
+            //foreach (var item in employees)
+            //{
+            //    Console.WriteLine(item);
+            //}
+
+            #endregion
 
 
+            #region IComparer [BubbleSort]
+            //Employee[] employees =
+            //{
+            //    new Employee(10,"Samy",900),
+            //    new Employee(20,"Amr",6000),
+            //    new Employee(30,"Salma",200),
+            //};
+            //Helper<Employee>.BubbleSort(employees , new EmployeeNameComparer());
+
+            //foreach (var item in employees)
+            //{
+            //    Console.WriteLine(item);
+            //}
+            //// Id = 20 , Name = Amr , Salary = 6000
+            //// Id = 30 , Name = Salma , Salary = 200
+            //// Id = 10 , Name = Samy , Salary = 900 
+            #endregion
         }
     }
 }
