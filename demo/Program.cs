@@ -216,7 +216,7 @@ namespace demo
 
             #region override on Only Equals()
 
-            //// Equals -> True But GetHashCode() Fiffrent
+            //// Equals -> True But GetHashCode() Diffrent
             //// And That Is Not Correct
 
             //string Message = emp01.Equals(emp02) ? "Equals" : "Not Equals";

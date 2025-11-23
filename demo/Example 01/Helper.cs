@@ -10,11 +10,11 @@ namespace demo.Example_01
     {
         #region Swap
         #region Without Generics
-        //public static void Swap(ref int x , ref int y)
+        //public static void Swap(ref int x, ref int y)
         //{
         //    int temp = x;
         //    x = y;
-        //    y = temp; 
+        //    y = temp;
         //}
         //public static void Swap(ref decimal x , ref decimal y)
         //{
@@ -87,12 +87,14 @@ namespace demo.Example_01
         //            // [1] Use Arr[i].Equals(value) -> Go override on It In Point Class
 
         //            // [2]
-        //            if (Arr[i].X == value.X &&  Arr[i].Y == value.Y)
+        //            if (Arr[i].X == value.X && Arr[i].Y == value.Y)
         //                return i;
 
         //        }
         //    }
-        //    return -1; 
+        //    return -1;
+        //}
+
         #endregion
 
         // Generic Method
